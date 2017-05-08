@@ -1,4 +1,4 @@
-Points: 8
+Points: 7
 ___
 Assigned to: NA
 ___
