@@ -1,4 +1,4 @@
-Points: NA
+Points: 50
 ___
 Assigned to: Ryan
 ___
