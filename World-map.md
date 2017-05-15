@@ -1,6 +1,6 @@
 Points: 50
 ___
-Assigned to: Ryan
+Assigned to: NA
 ___
 Dependencies: NA
 ___
